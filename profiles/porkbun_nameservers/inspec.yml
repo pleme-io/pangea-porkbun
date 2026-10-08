@@ -1,0 +1,8 @@
+name: porkbun_nameservers
+title: Manages a porkbun_nameservers resource
+version: 0.1.0
+supports:
+  - platform: porkbun
+depends:
+  - name: inspec-porkbun
+    url: https://github.com/pleme-io/inspec-porkbun
